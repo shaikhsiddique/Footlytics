@@ -1,0 +1,10 @@
+# Drop your trained .pkl files in this folder:
+#
+#   rating_model.pkl           {'model': <fitted SVR>, 'scaler': <fitted StandardScaler>}
+#   position_model.pkl         {'model': <fitted ExtraTreesClassifier>, 'label_encoder': <fitted LabelEncoder>}
+#   playstyle_clusters.pkl     dict keyed by 'forward' / 'defender' / 'midfielder' / 'attacking_mid',
+#                               each value: {'model': KMeans, 'scaler': StandardScaler,
+#                                            'features': [...], 'cluster_names': {0: '...', 1: '...'}}
+#   similarity_reference.pkl   cleaned DataFrame with a 'pos_group' column and 'Player Name' / 'Player Team'
+#
+# See app/services/model_registry.py for exactly how each file is loaded and used.
